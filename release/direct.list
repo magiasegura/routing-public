@@ -1,6 +1,6 @@
 # direct — auto-generated, do not edit
 # source: DigneZzZ/routing + custom.yaml
-# entries: 3175
+# entries: 3165
 +.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 +.10.in-addr.arpa
 +.100.100.in-addr.arpa
@@ -234,6 +234,7 @@
 +.apple-store.net
 +.apple-store.wang
 +.apple-studies.com
++.apple-support.akadns.net
 +.apple-usa.net
 +.apple-watch.com.ru
 +.apple.ae
@@ -265,6 +266,7 @@
 +.apple.com.co
 +.apple.com.de
 +.apple.com.do
++.apple.com.edgekey.net
 +.apple.com.gr
 +.apple.com.gy
 +.apple.com.jm
@@ -1060,6 +1062,7 @@
 +.cdek.ru
 +.cdek.shopping
 +.cdn-apple.com
++.cdn-apple.com.akadns.net
 +.cdn-vk.net
 +.cdnvideohub.com
 +.cegid-cloud.cn
@@ -1127,12 +1130,7 @@
 +.cian.site
 +.ciciq.net
 +.citilink.ru
-+.cl1-cdn.origin-apple.com.akadns.net
-+.cl2-cdn.origin-apple.com.akadns.net
 +.cl2.apple.com.edgekey.net.globalredir.akadns.net
-+.cl3-cdn.origin-apple.com.akadns.net
-+.cl4-cdn.origin-apple.com.akadns.net
-+.cl5-cdn.origin-apple.com.akadns.net
 +.cloudapp.net
 +.cloudappsecurity.com
 +.cloudru.cn
@@ -1148,7 +1146,6 @@
 +.comss.one
 +.comss.online
 +.comss.org
-+.configuration-lb.ls-apple.com.akadns.net
 +.cooliphonecasesstore.com
 +.coolmonster.net
 +.copymonkey.app
@@ -1214,7 +1211,6 @@
 +.datacloudmy.com
 +.dbo-dengi.online
 +.dctbeatsbydre.com
-+.dd-cdn.origin-apple.com.akadns.net
 +.ddacn6pr5v0tl.cloudfront.net
 +.de-rt.com
 +.de-rt.org
@@ -1483,8 +1479,6 @@
 +.groupib.sg
 +.groupib.us
 +.gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net
-+.gspe19-2-cn-ssl.ls-apple.com.akadns.net
-+.gspe19-cn.ls-apple.com.akadns.net
 +.gw2ru.com
 +.haicomdc.com
 +.hayya.ae
@@ -1538,7 +1532,9 @@
 +.icloud-sandbox.com
 +.icloud.ch
 +.icloud.com
++.icloud.com.akadns.net
 +.icloud.com.cn
++.icloud.com.edgekey.net
 +.icloud.de
 +.icloud.ee
 +.icloud.fi
@@ -1684,7 +1680,6 @@
 +.iphone-8.com.cn
 +.iphone-cd.com
 +.iphone-cn.com
-+.iphone-ld.origin-apple.com.akadns.net
 +.iphone-sh.com
 +.iphone-vip1.com
 +.iphone-vip2.com
@@ -1926,6 +1921,7 @@
 +.lovebeatsdr.com
 +.lovemarca.com
 +.lovina.app
++.ls-apple.com.akadns.net
 +.lync.cn
 +.m12.vc
 +.mac-mini.com
@@ -2383,8 +2379,8 @@
 +.opennet.dev
 +.opentranslatorstothings.org
 +.opticsforthecloud.net
++.origin-apple.com.akadns.net
 +.orithegame.com
-+.oscdn.origin-apple.com.akadns.net
 +.oskelly.co
 +.oskol.city
 +.ostin.com
@@ -2518,7 +2514,6 @@
 +.premiumlive.site
 +.priovtb.com
 +.prod-my.games
-+.prod-support.apple-support.akadns.net
 +.prodcontest.com
 +.projectmurphy.net
 +.projectsangam.com
@@ -2760,12 +2755,10 @@
 +.statics-marketingsites-eas-ms-com.akamaized.net
 +.statics-marketingsites-eus-ms-com.akamaized.net
 +.statics-marketingsites-wcus-ms-com.akamaized.net
-+.store.apple.com.edgekey.net
 +.store.apple.com.edgekey.net.globalredir.akadns.net
 +.straightouttasomewhere.com
 +.studiobeatsbydrdre.com
 +.successwithteams.com
-+.support-china.apple-support.akadns.net
 +.support-uber.com
 +.surface.com
 +.sustainthesound.com
@@ -2894,13 +2887,11 @@
 +.unidraw.io
 +.unirest.tech
 +.unlocklimitlesslearning.com
-+.updates-http.cdn-apple.com.akadns.net
 +.usa-beatsbydreheadphonesonsale.net
 +.userapi.com
 +.userpxt.io
 +.usocial.pro
 +.uwpcommunitytoolkit.com
-+.valid.origin-apple.com.akadns.net
 +.vfsforgit.com
 +.vfsforgit.org
 +.videobreakdown.com
@@ -3029,7 +3020,6 @@
 +.wpewebkit.org
 +.wuxiapple.com
 +.wwapple.net
-+.www-cdn.icloud.com.akadns.net
 +.www-sms-apple.com
 +.www.apple.com.edgekey.net.globalredir.akadns.net
 +.wwwapple.com
