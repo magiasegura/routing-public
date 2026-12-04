@@ -1,11 +1,13 @@
 # ai — auto-generated, do not edit
 # source: DigneZzZ/routing + custom.yaml
-# entries: 219
+# entries: 223
 +.agentclientprotocol.com
 +.ai.google.dev
++.ai.meta.com
 +.ai.studio
 +.aicode.googleapis.com
 +.aida.googleapis.com
++.aidemos.meta.com
 +.aisandbox-pa.googleapis.com
 +.aistudio.google.com
 +.alkalicore-pa.clients6.google.com
@@ -135,6 +137,7 @@
 +.langchain.com
 +.leonardo.ai
 +.liveperson.net
++.llama.com
 +.lmstudio.ai
 +.lovart.ai
 +.lpsnmedia.net
@@ -213,6 +216,7 @@
 +.tripo3d.ai
 +.turn.livekit.cloud
 +.typesafe.ai
++.vibes.ai
 +.webchannel-alkalimakersuite-pa.clients6.google.com
 +.windsurf.build
 +.windsurf.com
