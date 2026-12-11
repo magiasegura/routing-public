@@ -1,6 +1,6 @@
 # ai — auto-generated, do not edit
 # source: DigneZzZ/routing + custom.yaml
-# entries: 225
+# entries: 227
 +.agentclientprotocol.com
 +.ai.google.dev
 +.ai.meta.com
@@ -198,6 +198,8 @@
 +.proactivebackend-pa.googleapis.com
 +.production-openaicom-storage.azureedge.net
 +.qoder.com
++.qwen.ai
++.qwenlm.ai
 +.replicate.com
 +.robinfrontend-pa.googleapis.com
 +.runway.ml

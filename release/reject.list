@@ -1,6 +1,6 @@
 # reject — auto-generated, do not edit
 # source: DigneZzZ/routing + custom.yaml
-# entries: 1226
+# entries: 1232
 +.1l-hit.mail.ru
 +.1l-hit.vkplay.ru
 +.1oavsblobprodcus350.blob.core.windows.net
@@ -21,6 +21,8 @@
 +.aaxads.com
 +.ac3.msn.com
 +.acjs.aliyun.com
++.ad-cdn.qingting.fm
++.ad-cdn.qtfm.cn
 +.ad-channel.diwodiwo.xyz
 +.ad-delivery.net
 +.ad-display.diwodiwo.xyz
@@ -39,7 +41,9 @@
 +.ad.mi.com
 +.ad.mobile.youku.com
 +.ad.ozone.ru
++.ad.qingting.fm
 +.ad.qq.com
++.ad.qtfm.cn
 +.ad.qun.qq.com
 +.ad.sina.com.cn
 +.ad.tencentmusic.com
@@ -91,6 +95,8 @@
 +.adjust.net.in
 +.adjust.world
 +.adkwai.com
++.adlaunch.qingting.fm
++.adlaunch.qtfm.cn
 +.admetrica.ru
 +.admob-cn.com
 +.admob.com
