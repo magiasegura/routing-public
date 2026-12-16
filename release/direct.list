@@ -1,6 +1,6 @@
 # direct — auto-generated, do not edit
 # source: DigneZzZ/routing + custom.yaml
-# entries: 3166
+# entries: 3173
 +.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 +.10.in-addr.arpa
 +.100.100.in-addr.arpa
@@ -183,6 +183,7 @@
 +.alefbank.com
 +.alfa.me
 +.alfabank.ru
++.alfabank.sale
 +.alfabank.st
 +.algoritmika.org
 +.amt-insurance.com
@@ -1343,6 +1344,8 @@
 +.ebookforipad.com
 +.ecgapp.com.cn
 +.ecgapp.net
++.edna.id
++.edna.io
 +.edu-research.org
 +.edu22.info
 +.efproject.net
@@ -1893,6 +1896,7 @@
 +.ktalk.host
 +.ktech.team
 +.kumo.com
++.kvantora.ai
 +.l-msedge.net
 +.lamoda.ru
 +.latampartneruniversity.com
@@ -2276,7 +2280,6 @@
 +.mts.ru
 +.murom.info
 +.musickit.net
-+.mvideo.edna.io
 +.mvideo.ru
 +.mvk.com
 +.mwf-service.akamaized.net
@@ -2816,6 +2819,7 @@
 +.timelinestoryteller.com
 +.timeweb.cloud
 +.timeweb.com
++.timeweb.org
 +.timeweb.tech
 +.timewebcloud.kz
 +.tinkoff-group.com
@@ -2823,10 +2827,12 @@
 +.tinkoff.ru
 +.tinkoffmobile.com
 +.tips.tips
++.tiwi.pro
 +.tochka-tech.com
 +.tochka.com
 +.tok.media
 +.tokenator.top
++.tomyo.app
 +.topbeatsbydrdreoutlet.com
 +.topbeatsdealer.com
 +.topbeatsforsale.com
@@ -2848,6 +2854,7 @@
 +.turbopages.org
 +.tvappstore.net
 +.tvoyodbo.online
++.twc1.net
 +.twitch.tv
 +.twitchcdn.net
 +.twitchcon.com
