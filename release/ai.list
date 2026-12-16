@@ -1,6 +1,6 @@
 # ai — auto-generated, do not edit
 # source: DigneZzZ/routing + custom.yaml
-# entries: 237
+# entries: 239
 +.agentclientprotocol.com
 +.ai.google.dev
 +.ai.meta.com
@@ -187,6 +187,7 @@
 +.openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 +.openaicom.imgix.net
 +.openaicomproductionae4b.blob.core.windows.net
++.openaifoundation.org
 +.openaimerge.com
 +.openart.ai
 +.openclaw.ai
@@ -219,6 +220,7 @@
 +.stability.ai
 +.stitch.withgoogle.com
 +.syntx.ai
++.tabbit.ai
 +.talkai.info
 +.tapnow.ai
 +.themeforest.net

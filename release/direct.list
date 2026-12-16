@@ -1,6 +1,6 @@
 # direct — auto-generated, do not edit
 # source: DigneZzZ/routing + custom.yaml
-# entries: 3173
+# entries: 3175
 +.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 +.10.in-addr.arpa
 +.100.100.in-addr.arpa
@@ -51,6 +51,7 @@
 +.12diasderegalosdeitunes.hn
 +.12diasderegalosdeitunes.pe
 +.12joursdecadeauxdeitunes.com
++.1440.space
 +.16.172.in-addr.arpa
 +.168.192.in-addr.arpa
 +.17.172.in-addr.arpa
@@ -1642,6 +1643,7 @@
 +.imessage.tv
 +.img-prod-cms-rt-microsoft-com.akamaized.net
 +.img-s-msn-com.akamaized.net
++.imob.is
 +.imonsterbeats.com
 +.imovie.eu
 +.imoviegallery.com
