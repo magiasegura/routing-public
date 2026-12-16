@@ -10,7 +10,7 @@
   "DomesticDNSType": "DoH",
   "DomesticDNSDomain": "https://77.88.8.8/dns-query",
   "DomesticDNSIP": "77.88.8.8",
-  "LastUpdated": "1797412611",
+  "LastUpdated": "1797415235",
   "DnsHosts": {},
   "RouteOrder": "block-proxy-direct",
   "DirectSites": [
@@ -22,9 +22,7 @@
     "geoip:direct-ip",
     "geoip:ru"
   ],
-  "BlockSites": [
-    "geosite:reject"
-  ],
+  "BlockSites": ["geosite:reject"],
   "BlockIp": [],
   "DomainStrategy": "IPIfNonMatch",
   "FakeDNS": "false",
