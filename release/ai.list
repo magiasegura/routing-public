@@ -1,6 +1,6 @@
 # ai — auto-generated, do not edit
 # source: DigneZzZ/routing + custom.yaml
-# entries: 247
+# entries: 248
 +.agentclientprotocol.com
 +.ai.google.dev
 +.ai.meta.com
@@ -139,6 +139,7 @@
 +.jules.google.com
 +.kimi.ai
 +.kiro.dev
++.kling.ai
 +.labs.google
 +.labs.google.com
 +.labstailwind.pa.googleapis.com
