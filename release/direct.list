@@ -1,6 +1,6 @@
 # direct — auto-generated, do not edit
 # source: DigneZzZ/routing + custom.yaml
-# entries: 3175
+# entries: 3176
 +.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 +.10.in-addr.arpa
 +.100.100.in-addr.arpa
@@ -2957,6 +2957,7 @@
 +.vkworkspace.kz
 +.vmailru.net
 +.volganet.net
++.volna.top
 +.vsallin.net
 +.vsassets.io
 +.vscale.blog
