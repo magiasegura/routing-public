@@ -1,7 +1,8 @@
 # microsoft — auto-generated, do not edit
 # source: MetaCubeX geosite:microsoft + custom.yaml
-# entries: 758
+# entries: 713
 +.1drv.com
++.1drv.ms
 +.21vbc.com
 +.21vbluecloud.com
 +.21vbluecloud.net
@@ -24,7 +25,6 @@
 +.aspnetcdn.com
 +.atom.io
 +.aurora-customization-usw2.lithium.com
-+.az764295.vo.msecnd.net
 +.azchcdna.com
 +.azchcdnb.com
 +.azchcdnc.com
@@ -81,7 +81,6 @@
 +.azure-test.net
 +.azure.cn
 +.azure.com
-+.azure.microsoft.com
 +.azure.net
 +.azurecomcdn.net
 +.azurecomm.net
@@ -108,7 +107,6 @@
 +.azureiotsolutions.com
 +.azureiotsuite.cn
 +.azureiotsuite.com
-+.azuremarketplace.microsoft.com
 +.azuremigrate.download.prss.microsoft.com
 +.azuremigratetest.download.prss.microsoft.com
 +.azuremresolver.cn
@@ -143,7 +141,6 @@
 +.bingapistatistics.com
 +.bingparachute.com
 +.bingsandbox.com
-+.bingsettingssearch.trafficmanager.net
 +.bingstatic.com
 +.bingvisualsearch.com
 +.bingworld.com
@@ -159,7 +156,6 @@
 +.breakdown.me
 +.browser.events.data.msn.cn
 +.browser.events.data.msn.com
-+.builds.dotnet.microsoft.com
 +.c-msedge.net
 +.cafe.github.com
 +.callersbane.com
@@ -183,18 +179,14 @@
 +.collaborate.download.prss.microsoft.com
 +.collaborateppe.download.prss.microsoft.com
 +.collector.github.com
-+.copilot-proxy.githubusercontent.com
 +.copilot-stg.com
 +.copilot-telemetry-service.githubusercontent.com
 +.copilot-telemetry.githubusercontent.com
-+.copilot-workspace.githubnext.com
 +.copilot.com
-+.copilotprodattachments.blob.core.windows.net
 +.cortanaanalytics.com
 +.cortanaskills.com
 +.cosmosdb.info
 +.cosmosdb.net
-+.crl.microsoft.com
 +.crmdynint-gcc.com
 +.crmdynint.com
 +.crossborderexpansion.com
@@ -203,7 +195,6 @@
 +.dc.applicationinsights.azure.com
 +.dc.services.visualstudio.com
 +.dcg.microsoft.com
-+.default.exp-tas.com
 +.dependabot.com
 +.developer.microsoft.com
 +.devopsassessment.net
@@ -214,13 +205,11 @@
 +.docs.com
 +.doom.com
 +.dot.net
-+.dotnetcli.trafficmanager.net
 +.download.microsoft.com
 +.download.visualstudio.microsoft.com
 +.download.windowsupdate.com
 +.dreamspark.download.prss.microsoft.com
 +.dreamsparkuat.download.prss.microsoft.com
-+.dtlgalleryint.cloudapp.net
 +.dynamics.cn
 +.dynamics.com
 +.efproject.net
@@ -314,7 +303,6 @@
 +.live.net
 +.livefilestore.com
 +.livingyourambition.com
-+.location.microsoft.com
 +.lync.cn
 +.m12.vc
 +.makecode.org
@@ -475,7 +463,6 @@
 +.msauthimages.cn
 +.mschallenge2018.com
 +.mschcdn.com
-+.mscrl.microsoft.com
 +.msdn.com
 +.msdn.download.prss.microsoft.com
 +.msdprod-ad.download.prss.microsoft.com
@@ -534,7 +521,6 @@
 +.o365weve-dev.com
 +.o365weve-ppe.com
 +.o365weve.com
-+.ocsp.microsoft.com
 +.octocaptcha.com
 +.oemsoc.download.prss.microsoft.com
 +.oemsocuat.download.prss.microsoft.com
@@ -552,12 +538,14 @@
 +.officemktuat.download.prss.microsoft.com
 +.officeplus.cn
 +.officewebapps.cn
-+.onedrive
++.onedrive.co
++.onedrive.co.uk
 +.onedrive.com
-+.onedriveupdater
++.onedrive.eu
++.onedrive.net
++.onedrive.org
 +.onenote.com
 +.onenote.net
-+.oneocsp.microsoft.com
 +.onestore.ms
 +.onmschina.cn
 +.opensource.guide
@@ -568,13 +556,11 @@
 +.outingsapp.com
 +.outlook.cn
 +.outlook.com
-+.packages.microsoft.com
 +.passport.net
 +.pbiwebcontent.cn
 +.pixapp.net
 +.playfab.com
 +.playfabapi.com
-+.poshtestgallery.cloudapp.net
 +.poshtestgallery.com
 +.powerapps.cn
 +.powerappscdn.net
@@ -584,32 +570,8 @@
 +.powerbi.cn
 +.powerbi.com
 +.powershellgallery.com
-+.prodforza.blob.core.windows.net
-+.production-copilot-host-westus.webpubsub.azure.com
-+.productionresultssa0.blob.core.windows.net
-+.productionresultssa1.blob.core.windows.net
-+.productionresultssa10.blob.core.windows.net
-+.productionresultssa11.blob.core.windows.net
-+.productionresultssa12.blob.core.windows.net
-+.productionresultssa13.blob.core.windows.net
-+.productionresultssa14.blob.core.windows.net
-+.productionresultssa15.blob.core.windows.net
-+.productionresultssa16.blob.core.windows.net
-+.productionresultssa17.blob.core.windows.net
-+.productionresultssa18.blob.core.windows.net
-+.productionresultssa19.blob.core.windows.net
-+.productionresultssa2.blob.core.windows.net
-+.productionresultssa3.blob.core.windows.net
-+.productionresultssa4.blob.core.windows.net
-+.productionresultssa5.blob.core.windows.net
-+.productionresultssa6.blob.core.windows.net
-+.productionresultssa7.blob.core.windows.net
-+.productionresultssa8.blob.core.windows.net
-+.productionresultssa9.blob.core.windows.net
 +.projectmurphy.net
 +.projectsangam.com
-+.psg-int-centralus.cloudapp.net
-+.psg-int-eastus.cloudapp.net
 +.pwabuilder.com
 +.pxt.io
 +.r.bing.com
@@ -649,7 +611,6 @@
 +.sovcloud-usercontent.cn
 +.sovcloud.cn
 +.spo-msedge.net
-+.spoprod-a.akamaihd.net
 +.sprinklesapp.com
 +.sqlserveronlinux.com
 +.staffhub.ms
@@ -662,7 +623,6 @@
 +.storeedge.microsoft.com
 +.storeedgefd.dsx.mp.microsoft.com
 +.successwithteams.com
-+.sundry-star-net-geo.trafficmanager.net
 +.surface.com
 +.surface.download.prss.microsoft.com
 +.surface.downloads.prss.microsoft.com
@@ -703,14 +663,10 @@
 +.vsallin.net
 +.vsassets.io
 +.vscode-cdn.net
-+.vscode-sync-insiders.trafficmanager.net
-+.vscode-sync.trafficmanager.net
 +.vscode-unpkg.net
 +.vscode-webview.net
-+.vscode.blob.core.windows.net
 +.vscode.dev
 +.vscode.download.prss.microsoft.com
-+.vscode.search.windows.net
 +.vscodeedu.app
 +.vscodeedu.com
 +.vsmarketplacebadge.apphb.com
@@ -735,7 +691,6 @@
 +.windowsupdate.com
 +.winhec.com
 +.winhec.net
-+.www.microsoft.com
 +.xamarin.com
 +.xbox
 +.xbox.co
