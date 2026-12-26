@@ -1,3 +1,16 @@
 # vpndetect — auto-generated, do not edit
 # source: DigneZzZ/routing + custom.yaml
-# entries: 0
+# entries: 13
++.api.ipify.org
++.calls.okcdn.ru
++.checkip.amazonaws.com
++.gosuslugi.ru
++.gstatic.com
++.ifconfig.me
++.ip.mail.ru
++.ipv4-internet.yandex.net
++.ipv6-internet.yandex.net
++.mtalk.google.com
++.pushtrs.push.hicloud.com
++.pushtrs1.push.hicloud.com
++.token-drcn.push.dbankcloud.com
