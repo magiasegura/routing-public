@@ -10,7 +10,7 @@
   "DomesticDNSType": "DoH",
   "DomesticDNSDomain": "https://77.88.8.8/dns-query",
   "DomesticDNSIP": "77.88.8.8",
-  "LastUpdated": "1798352227",
+  "LastUpdated": "1798385493",
   "DnsHosts": {},
   "RouteOrder": "block-proxy-direct",
   "DirectSites": [
