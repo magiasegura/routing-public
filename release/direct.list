@@ -1,6 +1,6 @@
 # direct — auto-generated, do not edit
 # source: DigneZzZ/routing + custom.yaml
-# entries: 3177
+# entries: 3181
 +.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 +.10.in-addr.arpa
 +.100.100.in-addr.arpa
@@ -1999,6 +1999,7 @@
 +.mcchcdn.com
 +.mcs.st
 +.me.com
++.mediascope.net
 +.medrocket.me
 +.medsi.com
 +.medsi.pro
@@ -2831,6 +2832,7 @@
 +.tinkoffmobile.com
 +.tips.tips
 +.tiwi.pro
++.tns-counter.ru
 +.tochka-tech.com
 +.tochka.com
 +.tok.media
@@ -3100,6 +3102,8 @@
 +.ya.cc
 +.ya.ru
 +.yadi.sk
++.yadro.com
++.yadro.ru
 +.yammer.com
 +.yandex-ad.cn
 +.yandex-bank.net
