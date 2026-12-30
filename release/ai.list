@@ -1,6 +1,6 @@
 # ai — auto-generated, do not edit
 # source: DigneZzZ/routing + custom.yaml
-# entries: 253
+# entries: 255
 +.agentclientprotocol.com
 +.ai.dev
 +.ai.google.dev
@@ -122,6 +122,7 @@
 +.gemma.ai
 +.generativeai.google
 +.generativelanguage.googleapis.com
++.google.ai
 +.grammarly.com
 +.grazie.ai
 +.grazie.aws.intellij.net
@@ -181,6 +182,7 @@
 +.notion.so
 +.nousresearch.com
 +.novelai.net
++.o1158394.ingest.us.sentry.io
 +.oaistatic.com
 +.oaistatsig.com
 +.oaiusercontent.com

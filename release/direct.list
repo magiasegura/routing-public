@@ -1,6 +1,6 @@
 # direct — auto-generated, do not edit
 # source: DigneZzZ/routing + custom.yaml
-# entries: 3181
+# entries: 3184
 +.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 +.10.in-addr.arpa
 +.100.100.in-addr.arpa
@@ -653,6 +653,7 @@
 +.azurecosmosdb.net
 +.azurecr-test.cn
 +.azurecr.cn
++.azurecr.io
 +.azuredatabricks.net
 +.azuredevopslaunch.com
 +.azuredigitaltwin.com
@@ -1656,6 +1657,7 @@
 +.insidemacintosh.com
 +.insiderdevtour.com
 +.instant.arubanetworks.com
++.int-azure-api.net
 +.internetexplorer.co
 +.internetexplorer.com
 +.intunewiki.com
@@ -3013,6 +3015,7 @@
 +.wildberries.tm
 +.wildberries.uz
 +.windows-int.net
++.windows-ppe.net
 +.windows.com
 +.windows.net
 +.windows.nl
