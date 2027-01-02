@@ -1,6 +1,6 @@
 # direct — auto-generated, do not edit
 # source: DigneZzZ/routing + custom.yaml
-# entries: 3184
+# entries: 3185
 +.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 +.10.in-addr.arpa
 +.100.100.in-addr.arpa
@@ -1461,6 +1461,7 @@
 +.gismeteo.net
 +.gismeteo.ru
 +.gismeteo.st
++.glinka.app
 +.gobeatsye.com
 +.gobuyonlinestore.net
 +.gogettaxi.org
